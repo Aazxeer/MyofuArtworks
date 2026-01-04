@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Website</title>
+    <link rel="stylesheet" href="home.css">
+ 
+
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo">
+            </div>
+            <nav id="nav-menu">
+                <a href="">Home</a>
+                <a href="tos.html">Terms</a>
+                <a href="commission.html">Pricing</a>
+                <a href="#about">About</a>
+                <a href="#section1">Contact</a>
+            </nav>
+            <button class="header-button">Request</button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+   <div class="hero">
+        <h1>Hi! <br> I'm <span class="highlight">Myofu</span> !!</h1>
+        <p>I’d love to work with you! Please take a moment to</p>
+        <p>review my website before requesting a commission.</p> 
+        <a href="#section2" class="gallery-link"><button>See my work!</button></a>
+        <a href="#section1" class="gallery-link"><button>Commission me!</button></a>
+<div class="social-icons">
+  
+   
+</a>
+   
+</div>
+
+
+
+
+
+
+    </div>
+
+  
+
+   <section id="section2" class="content-container">
+    <h2>Featured Artworks</h2>
+
+   <div class="slideshow">
+    <div class="slide active">
+        <img src="images/art1.jpg" alt="Artwork 1">
+    </div>
+    <div class="slide">
+        <img src="images/art2.jpg" alt="Artwork 2">
+    </div>
+    <div class="slide">
+        <img src="images/art3.png" alt="Artwork 3">
+    </div>
+    <div class="slide">
+        <img src="images/art4.jpg" alt="Artwork 4">
+    </div>
+    <div class="slide">
+        <img src="images/art5.jpg" alt="Artwork 5">
+    </div>
+    <div class="slide">
+        <img src="images/art6.jpg" alt="Artwork 6">
+    </div>
+    <div class="slide">
+        <img src="images/art7.jpg" alt="Artwork 7">
+    </div>
+    <div class="slide">
+        <img src="images/art8.jpg" alt="Artwork 8">
+    </div>
+    <div class="slide">
+        <img src="images/art9.jpg" alt="Artwork 9">
+    </div>
+    <div class="slide">
+        <img src="images/art10.jpg" alt="Artwork 10">
+    </div>
+    <div class="slide">
+        <img src="images/art11.jpg" alt="Artwork 11">
+    </div>
+</div>
+</section>
+
+  <section id="section1" class="content-container">
+        <h2>Wanna work with me?</h2>
+        <p>If you’re interested in working together or</p>
+        <p>have a project idea, don’t hesitate to reach out.</p>
+        <p>I’d be happy to discuss the details with you.</p> 
+          <button>Contact</button>
+          <a href="tos.html" target="_blank" class="terms-link">read the terms</a>
+
+    </section>
+
+<section id="about" class="content-container">
+    <h2><span class="highlight">About Myofu</span></h2>
+    <p>
+        Myofu is a passionate digital artist specializing in vibrant and imaginative illustrations. <br>
+        With a unique style that blends fantasy, anime influences, and personal creativity, <br> Euria
+        brings characters and worlds to life through detailed artwork.
+    </p>
+    <p>
+        Whether it's commissions for portraits, character designs, or <br> custom illustrations,
+        Myofu loves collaborating with clients to create pieces that tell their stories. <br>
+        Explore the gallery above to see some of the recent work, and feel free to reach out
+        for commissions!
+    </p>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Modal for Contact Card -->
+<div id="contactModal" class="modal" style="display: none;">
+    <div class="modal-content">
+        <div class="card" id="contactCard">
+            <div class="card-face front">
+                <img src="images/EURIA_ID.png" alt="EURIA ID">
+                <div class="social-links">
+                    <a href="https://www.facebook.com/myofutsyu" target="_blank"><img src="images/FacebookWhite.png" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/myofutsyu/" target="_blank"><img src="images/InstagramWhite.png" alt="Instagram"></a>
+                    <a href="https://x.com/myofutsyu" target="_blank"><img src="images/XlogoWhite.png" alt="X"></a>
+                    <a href="https://www.tiktok.com/@myofutsyu" target="_blank" class="tiktok-link"><img src="images/TiktokWhite2.png" alt="TikTok"></a>
+                </div>
+            </div>
+            <div class="card-face back">
+                <img src="images/WashingMachineHeart.png" alt="Card Back">
+            </div>
+        </div>
+        <p id="closeButton">▼</p>
+    </div>
+</div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="Euria Logo">
+            </div>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/myofutsyu" target="_blank"><img src="images/FacebookWhite.png" alt="Facebook"></a>
+                <a href="https://www.instagram.com/myofutsyu/" target="_blank"><img src="images/InstagramWhite.png" alt="Instagram"></a>
+                <a href="https://x.com/myofutsyu" target="_blank"><img src="images/XlogoWhite.png" alt="X"></a>
+                <a href="https://www.tiktok.com/@myofutsyu" target="_blank" class="tiktok-link"><img src="images/TiktokWhite2.png" alt="TikTok"></a>
+            </div>
+            <div class="footer-text">
+                <p>Copyright &copy; <span id="year"></span> Myofu.<br>
+                Made with style by Aazxeer.</p>
+            </div>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+
+
+
+
+</html>
+

@@ -1,0 +1,752 @@
+@font-face {
+  font-family: 'MEWATONIA';
+  src: url('MEWATONIA.ttf') format('woff2');
+}
+
+@font-face {
+  font-family: 'NUNITO';
+  src: url('NUNITO.ttf') format('woff2');
+}
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+   font-family: 'NUNITO';
+   background-color: #000000;
+   
+}
+
+/* Header */
+header {
+    background-color: #000000;
+    color: white;
+    padding: 10px 20px;
+    
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 20%;
+}
+
+.header-button {
+    background: linear-gradient(45deg, #ff4081, #ff79aa);
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: 27px;
+    font-family: NUNITO;
+    box-shadow: 0 4px 15px rgba(255, 64, 129, 0.4);
+}
+
+.header-button:hover {
+    background: linear-gradient(45deg, #ff79aa, #ffb3d1);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 64, 129, 0.6);
+}
+
+
+
+.logo img {
+    height: 70px;
+    margin-right: 450px; /* Space between logo and nav */
+    cursor: pointer;
+     transition: transform 0.3s ease, filter 0.3s ease;
+}
+.logo img:hover {
+    transform: scale(1.05) rotate(-1deg);
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3)); /* Soft shadow */
+
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    
+    font-size: 1.1em;
+    position: relative;
+    padding: 5px 10px;
+    border-radius: 12px;
+    transition: 
+        color 0.3s ease,    
+        transform 0.3s ease, 
+        background-color 0.3s ease, 
+        box-shadow 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff4081;  /* text color change */
+    transform: scale(1.1);
+    background-color: #ffd6f0;
+    box-shadow: 0 4px 12px rgba(255, 64, 129, 0.4);
+}
+
+
+
+
+
+.hero {
+    height: 100vh;
+    background-image: url('images/EuriaBackground1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    z-index: -1;
+    display: flex;              /* Needed for flex alignment */
+    flex-direction: column;
+    justify-content: center;    /* Center vertically */
+    align-items: flex-start;    /* Align left */
+
+    color: white;
+    font-size: 3em;
+    text-shadow: 2px 2px 5px black;
+    font-family: NUNITO;
+}
+
+.gallery-link {
+    margin-left: 20%;
+    margin-top: 30px;
+    display: inline-block;
+}
+
+.hero button {
+    padding: 22px 60px;
+    font-size: 25px;
+    background: rgba(255, 64, 128, 0);
+    color: white;
+    font-family: 'NUNITO';
+    border: solid white 2px;
+    border-radius: 48px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+}
+
+.hero button:hover {
+    transform: scale(1.05);
+    background: white;
+    color: black;
+ 
+}
+
+
+.hero p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.hero h1,
+.hero p {
+    margin-left: 20%;
+    text-align: left;
+}
+
+
+
+
+
+.content-container {
+    padding: 60px 20px;
+     color: white;  
+     
+     
+}
+
+
+
+.content-container:nth-child(even) {
+    background-color: #000000;
+}
+
+.content-container h2 {
+    margin-bottom: 20px;
+}
+
+.content-container p {
+    line-height: 1.6;
+     font-size: 20px;
+}
+
+#section1 {
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), /* Black overlay with 50% opacity */
+        url('images/art2.jpg'); /* Your image */
+    background-size: cover;        /* Cover the section */
+    background-position: center;   /* Center the image */
+    background-attachment: fixed;  /* Fixed while scrolling */
+                   /* Text color */
+                   min-height: 400px; 
+}
+
+#section1 h2{
+    margin-top: 5%;
+    font-size: 40px;
+}
+
+#section1 h2,
+#section1 p {
+    
+    margin-left: 20%; /* Align text with logo */
+   
+}
+
+#section1 button {
+
+    margin-left: 20%;       /* Align with logo and text */
+    margin-top: 30px;       /* Space below the paragraph */
+    padding: 22px 60px;     /* Adjust size */
+    font-size: 25px;
+    background: rgba(255, 64, 128, 0);
+    color: white;
+    font-family: 'NUNITO';
+    border: solid white 2px;
+    border-radius: 48px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+
+}
+
+#section1 button:hover {
+    transform: scale(1.05);
+    background: white;
+    color: rgb(0, 0, 0);
+    
+}
+
+
+#section2 {
+    background-color: #000000;   /* Optional background */
+    display: flex;               /* Enable flexbox */
+    flex-direction: column;      /* Stack text vertically */
+    justify-content: flex-start; /* Align text to the top */
+    align-items: center;         /* Center text horizontally */
+    padding-top: 20px;           /* Space from the top inside section */
+    padding-left: 20px;
+    padding-right: 20px;
+    min-height: 800px;           /* Optional: ensure section has enough height */
+    text-align: center;          /* Center text alignment inside each element */
+}
+
+#section2{
+    font-size: 23px;
+}
+
+#about {
+    text-align: center;
+    padding-bottom: 120px;
+}
+
+#about h2 {
+    font-size: 55px;
+}
+
+
+#about p {
+    margin-bottom: 24px; /* adjust if you want more space */
+    line-height: 1.6;
+    font-size: 22px;
+}
+
+
+
+.slideshow {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    margin: 50px auto;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.45);
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    perspective: 1000px;
+}
+
+.card {
+    width: 700px;
+    height: 400px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    cursor: grab;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    overflow: hidden;
+    background: linear-gradient(135deg, rgb(0, 0, 0), rgba(255,255,255,0.05));
+    box-shadow: inset 0 0 20px rgba(255,255,255,0.2);
+}
+
+.card-face img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.front {
+    transform: rotateY(0deg);
+}
+
+.back {
+    transform: rotateY(180deg);
+}
+
+.card:hover {
+    box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+}
+
+.social-links {
+    position: absolute;
+    bottom: 60px;
+    right: 120px;
+    display: flex;
+    gap: 10px;
+}
+
+.social-links a img {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover img {
+    transform: scale(1.1);
+}
+
+.social-links a.tiktok-link {
+    margin-left: -5px;
+}
+
+.social-links a.tiktok-link img {
+    width: 30px;
+    height: 30px;
+    width: 55px;
+    height: 55px;
+    
+ 
+}
+
+#closeButton {
+    color: white;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+#closeButton:hover {
+    color: #ff4081;
+}
+
+
+
+
+
+/* Footer */
+footer {
+    background-color: #000000;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    font-family: 'NUNITO';
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo img {
+    height: 60px;
+    filter: brightness(0) invert(1); /* Make logo white if it's dark */
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social a img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease;
+}
+
+.footer-social a:hover img {
+    transform: scale(1.1);
+}
+
+.footer-social a.tiktok-link {
+    margin-left: -5px;
+}
+
+.footer-social a.tiktok-link img {
+    width: 32px;
+    height: 32px;
+}
+
+
+
+.footer-text p {
+    margin: 0;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+  .highlight {
+    position: relative;
+    display: inline-block;
+  }
+
+  .highlight::after {
+    content: "";
+    position: absolute;
+    left: -12px;
+    bottom: 7px;
+    width: 110%;
+    height: 50px;
+    background: #f7a7d8;
+    z-index: -1;
+    border-radius: 16px;
+  }
+
+.terms-link {
+    display: inline-block;
+    margin-left: 20px;
+    padding: 10px 20px;
+    background: linear-gradient(45deg, #ff4081, #ff79aa);
+    color: white;
+    text-decoration: none;
+    font-family: 'NUNITO';
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 64, 129, 0.4);
+}
+
+.terms-link:hover {
+    background: linear-gradient(45deg, #ff79aa, #ffb3d1);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 64, 129, 0.6);
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+@media (max-width: 768px) {
+    /* Header */
+    header {
+        padding: 10px 15px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        margin-left: 0;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .logo img {
+        height: 50px;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .header-button {
+        font-size: 1em;
+        padding: 10px 20px;
+        margin-left: 0;
+    }
+
+    /* Hero */
+.hero {
+    display: flex;
+    flex-direction: column;   /* stack items vertically */
+    align-items: flex-start;  /* left align everything */
+    
+    height: auto;
+    padding: 50px 20px;
+}
+
+
+    .hero h1
+     {
+        margin-left: 0;
+        font-size: 2em;
+    }
+
+    .hero p {
+        font-size: 20px;
+        margin-left: 0;
+    }
+
+ 
+
+.hero button {
+    padding: 19px 33px;
+    font-size: 24px;
+    color: black;
+    background-color: white;
+
+    width: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.hero a {
+    text-decoration: none;
+}
+
+    .gallery-link {
+        margin-left: 0;
+    }
+
+    /* Content sections */
+    .content-container {
+        padding: 40px 20px;
+    }
+
+    #section1 h2,
+    #section1 p {
+        margin-left: 0;
+    }
+
+    #section1 button {
+            margin-left: 0;
+           color: black;
+        background-color: white;
+    }
+
+    #section2 {
+        padding: 20px;
+        min-height: 600px;
+    }
+
+    #section2 h2 {
+        font-size: 2em;
+    }
+
+    #about h2 {
+        font-size: 3em;
+    }
+
+    #about p {
+        font-size: 1.2em;
+    }
+
+    /* Slideshow */
+    .slideshow {
+        width: 300px;
+        height: 300px;
+        margin: 30px auto;
+    }
+
+    /* Modal */
+    .card {
+        width: 90vw;
+        max-width: 400px;
+        height: 250px;
+    }
+
+    .social-links {
+        bottom: 40px;
+        right: 40px;
+        gap: 8px;
+    }
+
+    .social-links a img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .social-links a.tiktok-link img {
+        width: 38px;
+        height: 38px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 30px 20px;
+    }
+
+    .footer-container {
+        gap: 15px;
+    }
+
+    .footer-logo img {
+        height: 50px;
+    }
+
+    .footer-social {
+        gap: 12px;
+    }
+
+    .footer-social a img {
+        width: 25px;
+        height: 25px;
+    }
+
+    .footer-social a.tiktok-link img {
+        width: 27px;
+        height: 27px;
+    }
+
+    .footer-text p {
+        font-size: 12px;
+    }
+
+    /* Highlight */
+    .highlight::after {
+        height: 40px;
+    }
+
+    /* Hamburger Menu */
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+        gap: 4px;
+    }
+
+    .hamburger span {
+        width: 25px;
+        height: 3px;
+        background-color: white;
+        transition: 0.3s;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 5px);
+    }
+
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -5px);
+    }
+
+    #nav-menu {
+        position: fixed;
+        background-color: rgba(0, 0, 0, 0.9);
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: left 0.3s ease;
+        z-index: 1000;
+    }
+
+    #nav-menu.active {
+        left: 0;
+    }
+
+    .close-btn {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 2em;
+        color: white;
+        cursor: pointer;
+        z-index: 1001;
+    }
+
+    #nav-menu a {
+        font-size: 1.5em;
+        margin: 20px 0;
+        padding: 10px 20px;
+        border-radius: 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+    
